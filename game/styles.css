@@ -1,0 +1,37 @@
+/* Ember Ridge Circuit — page chrome around the canvas. The game itself is
+   drawn on the canvas; this only centres it and keeps the page quiet. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a0e14;
+  color: #d7dee6;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+
+canvas {
+  display: block;
+  width: min(1280px, 100vw);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  background: #4c8a3f;
+}
+
+.hint {
+  margin: 0;
+  font-size: 13px;
+  color: #8fa1b3;
+  text-align: center;
+}
